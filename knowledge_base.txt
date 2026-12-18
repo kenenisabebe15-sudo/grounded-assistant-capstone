@@ -1,0 +1,8 @@
+Student Study Hub Policy: Our platform provides free study guides for high school Mathematics, Physics, Chemistry, and Information Technology.
+Account Registration: Students must register using a valid email address and create a password with at least 8 characters.
+Study Schedule: Live online tutoring sessions run Monday through Friday from 4:00 PM to 7:00 PM.
+Exam Preparation: Practice quizzes are updated every Sunday and include step-by-step solutions.
+Certificate Rules: Students who score 80 percent or higher on the final assessment earn a free digital completion certificate.
+Device Support: The platform works on Android phones, Windows laptops, and web browsers without extra software.
+Support Hours: Technical support is available via email at help@studentstudyhub.org and replies within 24 hours.
+Offline Access: PDF textbooks and summary notes can be downloaded for offline reading anytime.
